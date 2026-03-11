@@ -1,0 +1,6 @@
+{
+  "name": "Jordan Medical Tourism Guide",
+  "description": "An intelligent bilingual web application for medical and natural therapy tourism in Jordan. It includes a smart recommendation system for hospitals and doctors, information about natural therapeutic sites, hotels, and transport options.",
+  "authors": ["Raghda Karajah", "Mariam Al-Dweiri"],
+  "version": "1.0.0"
+}
